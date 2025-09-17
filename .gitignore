@@ -1,0 +1,13 @@
+# Ignore meta files
+*.meta
+*.zip
+
+# Ignore subfolders and their contents
+B4A/Objects/
+B4A/Autobackups/
+
+B4i/Objects/
+B4i/Autobackups/
+
+B4J/Objects/
+B4J/Autobackups/
